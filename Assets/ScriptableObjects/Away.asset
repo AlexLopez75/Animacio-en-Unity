@@ -11,6 +11,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 57fecb6f07164f14cb921a1bd1275319, type: 3}
   m_Name: Away
-  m_EditorClassIdentifier: Assembly-CSharp::Skins
-  TopPart: {fileID: 7441693351207756584, guid: f9a5b309d2bed364ab3916d8624a6400, type: 3}
-  LowPart: {fileID: -1807140829557154294, guid: f9a5b309d2bed364ab3916d8624a6400, type: 3}
+  m_EditorClassIdentifier: Assembly-CSharp::SkinData
+  skinName: Away
+  icon: {fileID: 2800000, guid: c004c400407ce854f957a266f6d08077, type: 3}
+  outfitName: 
