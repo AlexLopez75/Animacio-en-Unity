@@ -15,7 +15,7 @@ public class SkinSelector : MonoBehaviour
 
     private void Start()
     {
-        SelectSkin(0); // first skin: Base
+        SelectSkin(0);
     }
 
     public void Confirm()

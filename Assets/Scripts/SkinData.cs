@@ -4,7 +4,7 @@ using UnityEngine;
 public class SkinData : ScriptableObject
 {
     public string skinName;
-    public Texture2D icon;
+    public Sprite icon;
     public string outfitName;
 }
 

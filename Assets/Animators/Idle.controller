@@ -48,7 +48,7 @@ AnimatorState:
   m_MirrorParameterActive: 0
   m_CycleOffsetParameterActive: 0
   m_TimeParameterActive: 0
-  m_Motion: {fileID: 9001588707299227556, guid: 33a1c66b45d2a9f43b2ea15d223265b5, type: 3}
+  m_Motion: {fileID: -2928345811339764901, guid: 35df89fdd43c2114fb1242894333c8e3, type: 3}
   m_Tag: 
   m_SpeedParameter: 
   m_MirrorParameter: 
@@ -75,7 +75,7 @@ AnimatorState:
   m_MirrorParameterActive: 0
   m_CycleOffsetParameterActive: 0
   m_TimeParameterActive: 0
-  m_Motion: {fileID: 7709686125681325085, guid: f9a5b309d2bed364ab3916d8624a6400, type: 3}
+  m_Motion: {fileID: 7709686125681325085, guid: 35df89fdd43c2114fb1242894333c8e3, type: 3}
   m_Tag: 
   m_SpeedParameter: 
   m_MirrorParameter: 
@@ -90,7 +90,7 @@ AnimatorController:
   m_Name: Idle
   serializedVersion: 5
   m_AnimatorParameters:
-  - m_Name: Selected
+  - m_Name: Confirm
     m_Type: 9
     m_DefaultFloat: 0
     m_DefaultInt: 0
@@ -118,7 +118,7 @@ AnimatorStateTransition:
   m_Name: 
   m_Conditions:
   - m_ConditionMode: 1
-    m_ConditionEvent: Selected
+    m_ConditionEvent: Confirm
     m_EventTreshold: 0
   m_DstStateMachine: {fileID: 0}
   m_DstState: {fileID: 4533285659640547757}
@@ -155,7 +155,7 @@ AnimatorState:
   m_MirrorParameterActive: 0
   m_CycleOffsetParameterActive: 0
   m_TimeParameterActive: 0
-  m_Motion: {fileID: -8626018102539964909, guid: 33a1c66b45d2a9f43b2ea15d223265b5, type: 3}
+  m_Motion: {fileID: 5283976485091270057, guid: 35df89fdd43c2114fb1242894333c8e3, type: 3}
   m_Tag: 
   m_SpeedParameter: 
   m_MirrorParameter: 
