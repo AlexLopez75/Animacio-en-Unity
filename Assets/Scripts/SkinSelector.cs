@@ -1,5 +1,6 @@
 using TMPro;
 using UnityEngine;
+using static UnityEditor.SceneView;
 
 public class SkinSelector : MonoBehaviour
 {
@@ -12,6 +13,8 @@ public class SkinSelector : MonoBehaviour
 
     private GameObject currentOutfit;
     private bool isConfirmed = false;
+    public SmoothCamera cameraMover;
+    public Transform nextCameraView;
 
     private void Start()
     {
@@ -25,6 +28,13 @@ public class SkinSelector : MonoBehaviour
 
         skinsPanel.SetActive(false);
         confirmButton.SetActive(false);
+        skinNameText.gameObject.SetActive(false);
+
+        Debug.Log($"cameraMover={cameraMover} | nextCameraView={nextCameraView}");
+        if (cameraMover != null && nextCameraView != null)
+        {
+            cameraMover.MoveToView(nextCameraView);
+        }
     }
 
     public void SelectSkin(int index)
