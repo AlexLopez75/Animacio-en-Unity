@@ -1,6 +1,6 @@
+using BitWave_Labs.AnimatedTextReveal;
 using TMPro;
 using UnityEngine;
-using static UnityEditor.SceneView;
 
 public class SkinSelector : MonoBehaviour
 {
@@ -8,8 +8,10 @@ public class SkinSelector : MonoBehaviour
     [SerializeField] private Transform player;
     [SerializeField] private Animator playerAnimator;
     [SerializeField] private TMP_Text skinNameText;
+    [SerializeField] private GameObject textBackground;
     [SerializeField] private GameObject skinsPanel;
     [SerializeField] private GameObject confirmButton;
+    [SerializeField] private AnimateText animateText;
 
     private GameObject currentOutfit;
     private bool isConfirmed = false;
@@ -29,8 +31,8 @@ public class SkinSelector : MonoBehaviour
         skinsPanel.SetActive(false);
         confirmButton.SetActive(false);
         skinNameText.gameObject.SetActive(false);
+        textBackground.SetActive(false);
 
-        Debug.Log($"cameraMover={cameraMover} | nextCameraView={nextCameraView}");
         if (cameraMover != null && nextCameraView != null)
         {
             cameraMover.MoveToView(nextCameraView);
@@ -63,6 +65,11 @@ public class SkinSelector : MonoBehaviour
         }
 
         skinNameText.text = skin.skinName;
+
+        if (animateText != null)
+        {
+            animateText.ShowSkin(index);
+        }
     }
 
 }
